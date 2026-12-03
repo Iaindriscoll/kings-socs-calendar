@@ -1,34 +1,6 @@
 {
   "events": [
     {
-      "start": "2026-12-03T08:00:00+00:00",
-      "end": "2026-12-03T09:00:00+00:00",
-      "allDay": false,
-      "title": "Physical Tour | Ernest Austin Buist | Year 8 AY 27-28",
-      "location": ""
-    },
-    {
-      "start": "2026-12-03T08:00:00+00:00",
-      "end": "2026-12-03T09:00:00+00:00",
-      "allDay": false,
-      "title": "Physical Tour | Azra Tokmak | Year 10 AY 27-28",
-      "location": ""
-    },
-    {
-      "start": "2026-12-03T09:00:00+00:00",
-      "end": "2026-12-03T10:00:00+00:00",
-      "allDay": false,
-      "title": "Physical Tour |  Jack Rainbow & Lily Rainbow | FS2 & Year 2 AY 27-28",
-      "location": ""
-    },
-    {
-      "start": "2026-12-03T09:30:00+00:00",
-      "end": "2026-12-03T10:30:00+00:00",
-      "allDay": false,
-      "title": "Physical Tour | James Young | Year 3 AY 27-28",
-      "location": ""
-    },
-    {
       "start": "2026-12-06T13:00:00+00:00",
       "end": "2026-12-06T14:00:00+00:00",
       "allDay": false,
