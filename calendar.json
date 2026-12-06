@@ -1,20 +1,6 @@
 {
   "events": [
     {
-      "start": "2026-12-06T11:00:00+00:00",
-      "end": "2026-12-06T12:00:00+00:00",
-      "allDay": false,
-      "title": "Physical Tour | Jack Rainbow & Lily Rainbow | FS2 & Year 2 | AY 27-28",
-      "location": ""
-    },
-    {
-      "start": "2026-12-06T13:00:00+00:00",
-      "end": "2026-12-06T14:00:00+00:00",
-      "allDay": false,
-      "title": "Physical Tour | Jack Rainbow & Lily Rainbow | FS2 & Year 2 | AY 27-28",
-      "location": ""
-    },
-    {
       "start": "2026-12-13T09:00:00+00:00",
       "end": "2026-12-13T10:00:00+00:00",
       "allDay": false,
@@ -40,6 +26,13 @@
       "end": "2026-12-13T10:30:00+00:00",
       "allDay": false,
       "title": "Physical Tour | VALENTINA LAZZARI | Year 1 term 2 AY 26-27",
+      "location": ""
+    },
+    {
+      "start": "2026-12-13T09:30:00+00:00",
+      "end": "2026-12-13T10:30:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour | Jabir EL mahmoudi | Year 1 AY 27-28",
       "location": ""
     },
     {
