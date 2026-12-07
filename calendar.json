@@ -4,14 +4,14 @@
       "start": "2026-12-13T09:00:00+00:00",
       "end": "2026-12-13T10:00:00+00:00",
       "allDay": false,
-      "title": "Physical Tour | Khalid AlEfrangi | FS2 AY 27-28",
+      "title": "Physical Tour |  Miraal Ali Jan | FS 1 AY 27-28",
       "location": ""
     },
     {
       "start": "2026-12-13T09:00:00+00:00",
       "end": "2026-12-13T10:00:00+00:00",
       "allDay": false,
-      "title": "Physical Tour |  Miraal Ali Jan | FS 1 AY 27-28",
+      "title": "Physical Tour | Khalid AlEfrangi | FS2 AY 27-28",
       "location": ""
     },
     {
@@ -74,14 +74,21 @@
       "start": "2026-12-15T08:00:00+00:00",
       "end": "2026-12-15T09:00:00+00:00",
       "allDay": false,
-      "title": "Physical Tour | Aamna Mirza | FS 1 AY 27-28",
+      "title": "Physical Tour | Inaya Rehman | FS1 AY 27-28",
       "location": ""
     },
     {
       "start": "2026-12-15T08:00:00+00:00",
       "end": "2026-12-15T09:00:00+00:00",
       "allDay": false,
-      "title": "Physical Tour | Inaya Rehman | FS1 AY 27-28",
+      "title": "Physical Tour | Aamna Mirza | FS 1 AY 27-28",
+      "location": ""
+    },
+    {
+      "start": "2026-12-16T08:00:00+00:00",
+      "end": "2026-12-16T09:00:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour | Eisa Sadiq | FS2 AY 27-28",
       "location": ""
     },
     {
@@ -89,6 +96,27 @@
       "end": "2026-12-16T09:00:00+00:00",
       "allDay": false,
       "title": "Physical Tour | Jinan Yang | FS2 AY 27-28",
+      "location": ""
+    },
+    {
+      "start": "2026-12-16T11:00:00+00:00",
+      "end": "2026-12-16T12:00:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour | Anaya Borah Sharma | Year 1 AY 27-28",
+      "location": ""
+    },
+    {
+      "start": "2026-12-16T13:00:00+00:00",
+      "end": "2026-12-16T14:00:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour | Sofia Letizia Pettini | Year 7 AY 27-28",
+      "location": ""
+    },
+    {
+      "start": "2027-01-06T08:00:00+00:00",
+      "end": "2027-01-06T09:00:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour | ghaya abdulrhman | FS1 AY 27-28",
       "location": ""
     }
   ]
