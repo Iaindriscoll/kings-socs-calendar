@@ -22,6 +22,13 @@
       "location": ""
     },
     {
+      "start": "2026-12-13T09:00:00+00:00",
+      "end": "2026-12-13T10:00:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour |  Sophie Gordon | FS 1 AY 27-28",
+      "location": ""
+    },
+    {
       "start": "2026-12-13T09:30:00+00:00",
       "end": "2026-12-13T10:30:00+00:00",
       "allDay": false,
@@ -46,14 +53,14 @@
       "start": "2026-12-13T13:00:00+00:00",
       "end": "2026-12-13T14:00:00+00:00",
       "allDay": false,
-      "title": "Physical Tour | Rahul Planikumar | Year 13 AY 27-28",
+      "title": "Physical Tour | Yusuf Akram and Adam Akram | Year 6 and Year 9 AY 26-27",
       "location": ""
     },
     {
       "start": "2026-12-13T13:00:00+00:00",
       "end": "2026-12-13T14:00:00+00:00",
       "allDay": false,
-      "title": "Physical Tour | Yusuf Akram and Adam Akram | Year 6 and Year 9 AY 26-27",
+      "title": "Physical Tour | Rahul Planikumar | Year 13 AY 27-28",
       "location": ""
     },
     {
