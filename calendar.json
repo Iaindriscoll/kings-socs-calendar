@@ -76,6 +76,13 @@
       "allDay": false,
       "title": "Physical Tour | Ella Poll |  FS2 AY 27-28",
       "location": ""
+    },
+    {
+      "start": "2027-02-02T08:00:00+00:00",
+      "end": "2027-02-02T09:00:00+00:00",
+      "allDay": false,
+      "title": "Physical Tour | Hamid Abu El Riesh | Year 6/Year 7 AY 27-28",
+      "location": ""
     }
   ]
 }
